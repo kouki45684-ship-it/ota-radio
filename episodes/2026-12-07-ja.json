@@ -1,0 +1,294 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-07",
+ "lang": "ja",
+ "title": "イスカンデル発射機13基撃破と発表、無人機114機ほか",
+ "opening": [
+  {
+   "say": "おたラジオです。十二月七日月曜日、おはようございます。",
+   "show": "おたラジオです。12月7日月曜日、おはようございます。"
+  },
+  {
+   "say": "今日は軍事のニュースを五本、お届けします。",
+   "show": "今日は軍事のニュースを5本、お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "無人機114機、88機を撃墜と発表",
+   "points": [
+    "6日夜6時から無人機114機",
+    "ジェット式は78機中56機を撃墜",
+    "19か所に着弾、破片は6か所"
+   ],
+   "lines": [
+    {
+     "say": "まず、ウクライナへの無人機攻撃です。",
+     "show": "まず、ウクライナへの無人機攻撃です。"
+    },
+    {
+     "say": "ウクライナ空軍によりますと、ロシアは十二月六日の夜六時から、無人機百十四機で攻撃しました。",
+     "show": "空軍によると、ロシアは6日夜6時から、無人機114機で攻撃。"
+    },
+    {
+     "say": "発射したのは、ロシアのオリョールと、プリモルスコ・アフタルスクです。",
+     "show": "発射地点は、ロシアのオリョールとプリモルスコ・アフタルスク。"
+    },
+    {
+     "say": "占領下のクリミアのフバルディイスケと、占領下のドネツク州からも発射されました。",
+     "show": "占領下のクリミアのフバルディイスケや、ドネツク州からも発射。"
+    },
+    {
+     "say": "そのうち七十八機は、速度の速い、ジェット式のシャヘドだったとしています。",
+     "show": "うち78機は、速度の速いジェット式のシャヘドだったとしています。"
+    },
+    {
+     "say": "ほかに、ゲルベラ型や、おとり用のパロディヤ型なども使われました。",
+     "show": "ほかにゲルベラ型や、おとり用のパロディヤ型なども使われました。"
+    },
+    {
+     "say": "空軍は、七日朝八時の時点で、八十八機を撃ち落とすか、妨害で止めたと発表しています。",
+     "show": "空軍は7日朝8時時点で、88機を撃墜するか妨害で止めたと発表。"
+    },
+    {
+     "say": "ジェット式は、そのうち五十六機だったということです。",
+     "show": "ジェット式は、そのうち56機だったということです。"
+    },
+    {
+     "say": "着弾は十九か所、撃ち落とした機体の破片が落ちたのは六か所でした。",
+     "show": "着弾は19か所、撃墜した機体の破片の落下は6か所でした。"
+    },
+    {
+     "say": "数字は暫定で、朝の時点でも、まだ数機が上空を飛んでいたということです。",
+     "show": "数字は暫定で、朝の時点でもまだ数機が飛んでいたということです。"
+    }
+   ],
+   "url": "https://en.interfax.com.ua/news/general/1247991.html",
+   "link": {
+    "url": "https://en.interfax.com.ua/news/general/1247991.html",
+    "title": "Air defense downs 88 of 114 Russian drones, hits recorded at 19 locations",
+    "site": "Interfax-Ukraine",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_%2833%29.jpg"
+   }
+  },
+  {
+   "label": "イスカンデル発射機、13基を撃破と発表",
+   "points": [
+    "発射機は約70基と総司令官",
+    "8月以降に13基を破壊・損傷",
+    "クリミアから発射機を引き揚げ"
+   ],
+   "lines": [
+    {
+     "say": "二つ目は、ウクライナ軍トップの会見からです。",
+     "show": "2つ目は、ウクライナ軍トップの会見からです。"
+    },
+    {
+     "say": "ドラパティ総司令官は、十二月六日の軍の日の会見で、弾道ミサイル、イスカンデル・エムについて話しました。",
+     "show": "ドラパティ総司令官は6日の会見で、イスカンデルMについて話しました。"
+    },
+    {
+     "say": "ロシアは、その発射機およそ七十基を、ウクライナへの攻撃に使っていると述べました。",
+     "show": "ロシアは発射機約70基を、ウクライナ攻撃に使っていると述べました。"
+    },
+    {
+     "say": "そして、八月からの作戦で、十三基を破壊、または損傷させたと発表しています。",
+     "show": "8月からの作戦で、13基を破壊または損傷させたと発表しています。"
+    },
+    {
+     "say": "方法は二つあると説明しました。",
+     "show": "方法は2つあると説明しました。"
+    },
+    {
+     "say": "一つは、情報をもとに、待機場所や集結地を突き止めて攻撃するやり方です。",
+     "show": "1つは、情報をもとに待機場所や集結地を突き止めて攻撃する方法。"
+    },
+    {
+     "say": "もう一つは、ミサイルを発射した地点に無人機を送り、発射機を探して叩くやり方です。",
+     "show": "もう1つは、発射地点に無人機を送り、発射機を探して叩く方法です。"
+    },
+    {
+     "say": "総司令官は、ロシアが、クリミアから発射機を引き揚げたとも述べ、よい兆しだと話しました。",
+     "show": "ロシアがクリミアから発射機を引き揚げたとも述べ、よい兆しだと話しました。"
+    },
+    {
+     "say": "引き揚げの理由や、移動先は示されていません。",
+     "show": "引き揚げの理由や移動先は示されていません。"
+    },
+    {
+     "say": "いずれも、ウクライナ側の説明で、独立した確認はありません。",
+     "show": "いずれもウクライナ側の説明で、独立した確認はありません。"
+    }
+   ],
+   "url": "https://militarnyi.com/en/news/russia-uses-about-70-iskander-launchers-against-ukraine-13-already-destroyed-or-damaged-ukraine-s-commander-in-chief/",
+   "link": {
+    "url": "https://militarnyi.com/en/news/russia-uses-about-70-iskander-launchers-against-ukraine-13-already-destroyed-or-damaged-ukraine-s-commander-in-chief/",
+    "title": "Russia Uses About 70 Iskander Launchers Against Ukraine; 13 Already Destroyed or Damaged — Ukraine’s Commander-in-Chief",
+    "site": "Militarnyi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Army2016demo-075.jpg"
+   }
+  },
+  {
+   "label": "ジェット式無人機、撃墜率8割と発表",
+   "points": [
+    "ジェット式は約8割を撃墜",
+    "その4割はF-16の戦果",
+    "空対空ミサイルの補給に課題"
+   ],
+   "lines": [
+    {
+     "say": "三つ目も、同じ会見からです。",
+     "show": "3つ目も、同じ会見からです。"
+    },
+    {
+     "say": "ドラパティ総司令官は、ジェット式のシャヘド型無人機を、今はおよそ八割撃ち落とせていると述べました。",
+     "show": "総司令官は、ジェット式シャヘドを今は約8割撃ち落とせていると述べました。"
+    },
+    {
+     "say": "ただ、残りの二割も、防空部隊にとっては、とても厳しい状況だとしています。",
+     "show": "ただ、残りの2割も防空部隊にはとても厳しい状況だとしています。"
+    },
+    {
+     "say": "ゼレンスキー大統領は、九月には、撃墜率をおよそ五十五パーセントとしていました。",
+     "show": "ゼレンスキー大統領は9月には、撃墜率を約55%としていました。"
+    },
+    {
+     "say": "従来のプロペラ式のシャヘドは、天候しだいで、九十五パーセントから、ほぼすべてを落とせているということです。",
+     "show": "従来のプロペラ式は、天候しだいで95%からほぼすべてを落とせているそうです。"
+    },
+    {
+     "say": "ジェット式の撃墜のうち、四割は、戦闘機エフ・ジュウロクによるものだと述べました。",
+     "show": "ジェット式の撃墜のうち4割は、F-16によるものだと述べました。"
+    },
+    {
+     "say": "一方で、エフ・ジュウロクやミグに積む、空対空ミサイルの補給に、問題があると打ち明けています。",
+     "show": "一方で、F-16やミグに積む空対空ミサイルの補給に問題があるとしています。"
+    },
+    {
+     "say": "足りない数は明かしていません。",
+     "show": "足りない数は明かしていません。"
+    },
+    {
+     "say": "撃墜率などは、ウクライナ側の発表で、独立した確認はありません。",
+     "show": "撃墜率などはウクライナ側の発表で、独立した確認はありません。"
+    }
+   ],
+   "url": "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/",
+   "link": {
+    "url": "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/",
+    "title": "Ukraine now shooting down 80% of Russia's jet-powered drones, Drapatyi says",
+    "site": "The Kyiv Independent",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/F-16_June_2008.jpg"
+   }
+  },
+  {
+   "label": "射程を延ばしたルータ、年内に供給へ",
+   "points": [
+    "改良型ルータ・ブロック2",
+    "メーカー「年内にウクライナへ」",
+    "射程は報道で表記が分かれる"
+   ],
+   "lines": [
+    {
+     "say": "四つ目は、ウクライナに巡航ミサイルを納めている、ヨーロッパのメーカーの話です。",
+     "show": "4つ目は、ウクライナに巡航ミサイルを納める欧州メーカーの話です。"
+    },
+    {
+     "say": "オランダに本社を置く、デスティヌスというメーカーです。",
+     "show": "オランダに本社を置く、デスティヌスというメーカーです。"
+    },
+    {
+     "say": "創業者のミハイル・ココリチ氏が、イギリスのガーディアン紙に語りました。",
+     "show": "創業者のミハイル・ココリチ氏が、英ガーディアン紙に語りました。"
+    },
+    {
+     "say": "改良型の巡航ミサイル、ルータ・ブロック・ツーが、年内にウクライナに届く見込みだと明らかにしています。",
+     "show": "改良型の巡航ミサイル「ルータ ブロック2」が、年内に届く見込みだとしています。"
+    },
+    {
+     "say": "射程は、報道によって数字が異なります。",
+     "show": "射程は、報道によって数字が異なります。"
+    },
+    {
+     "say": "ウクライナの軍事メディアは最大八百キロと伝え、メーカーのサイトでは七百キロ超とされています。",
+     "show": "軍事メディアは最大800km、メーカーのサイトでは700km超とされています。"
+    },
+    {
+     "say": "運べる重さは、二百五十キロだということです。",
+     "show": "搭載量は250kgだということです。"
+    },
+    {
+     "say": "今の型のルータは、十月の時点で、月に三百発近くを作り、累計で千七百五十発を超えたとされます。",
+     "show": "今の型は10月時点で月に300発近くを作り、累計1750発を超えたとされます。"
+    },
+    {
+     "say": "十一月のクリミア橋への攻撃でも、無人機やほかのミサイルとともに使われたと伝えられています。",
+     "show": "11月のクリミア橋への攻撃でも、無人機などとともに使われたと伝えられています。"
+    }
+   ],
+   "url": "https://kyivindependent.com/ukraine-expected-to-receive-upgraded-ruta-cruise-missiles-by-years-end-manufacturer-says/",
+   "link": {
+    "url": "https://kyivindependent.com/ukraine-expected-to-receive-upgraded-ruta-cruise-missiles-by-years-end-manufacturer-says/",
+    "title": "Ukraine expected to receive upgraded Ruta cruise missiles by year's end, manufacturer says",
+    "site": "The Kyiv Independent",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Destinus_Ruta_au_Salon_du_Bourget_2025.jpg"
+   }
+  },
+  {
+   "label": "弾薬工場の被害、衛星画像で示される",
+   "points": [
+    "ニジニノブゴロド州の53アルセナル",
+    "作業棟2棟の被害が衛星画像に",
+    "FAB-3000などを作る工場"
+   ],
+   "lines": [
+    {
+     "say": "最後は、ロシアの弾薬工場への攻撃の続報です。",
+     "show": "最後は、ロシアの弾薬工場への攻撃の続報です。"
+    },
+    {
+     "say": "ウクライナ軍の参謀本部は、十二月四日に、ニジニノブゴロド州の弾薬工場、五十三アルセナルを攻撃したと発表していました。",
+     "show": "参謀本部は、4日にニジニノブゴロド州の工場「53アルセナル」を攻撃したと発表。"
+    },
+    {
+     "say": "弾薬を組み立てる工程の作業場が、損傷したとしています。",
+     "show": "弾薬を組み立てる工程の作業場が損傷したとしています。"
+    },
+    {
+     "say": "今回、監視チャンネルが公開した衛星画像で、作業棟二棟が被害を受けた様子が示されました。",
+     "show": "監視チャンネルが公開した衛星画像で、作業棟2棟の被害が示されました。"
+    },
+    {
+     "say": "ウクライナの軍事メディア、ミリタルヌイが伝えたもので、画像の提供元は明かされていません。",
+     "show": "軍事メディアのミリタルヌイが伝えたもので、画像の提供元は明かされていません。"
+    },
+    {
+     "say": "この工場は、重さ三トンの大型爆弾、エフエービー・サンゼンなどの航空爆弾や、砲弾を作っています。",
+     "show": "工場は、重さ3トンのFAB-3000などの航空爆弾や、砲弾を作っています。"
+    },
+    {
+     "say": "同じ日には、近くのジェルジンスクにある、爆薬の大手メーカーも攻撃されたと、参謀本部は発表しています。",
+     "show": "同じ日には、ジェルジンスクの爆薬大手も攻撃されたと参謀本部は発表。"
+    },
+    {
+     "say": "ロシア側の公式な反応はなく、生産への影響は分かっていません。",
+     "show": "ロシア側の公式な反応はなく、生産への影響は分かっていません。"
+    }
+   ],
+   "url": "https://militarnyi.com/en/news/satellite-images-confirm-strikes-on-two-workshops-at-53-arsenal-plant-where-shoigu-launched-fab-3000-production/",
+   "link": {
+    "url": "https://militarnyi.com/en/news/satellite-images-confirm-strikes-on-two-workshops-at-53-arsenal-plant-where-shoigu-launched-fab-3000-production/",
+    "title": "Satellite Images Confirm Strikes on Two Workshops at ‘53 Arsenal’ Plant Where Shoigu Launched FAB-3000 Production",
+    "site": "Militarnyi",
+    "image": "https://militarnyi.com/wp-content/uploads/2026/12/TSehy-zavodu-53-Arsenal-urazheni-4-grudnya.Foto-Absolyutno-nadijne-dzherelo-e1796546156872-1.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "以上、おたラジオでした。よい一週間を。",
+   "show": "以上、おたラジオでした。よい一週間を。"
+  }
+ ],
+ "highlight": 0
+}
