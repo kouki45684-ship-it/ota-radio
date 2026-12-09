@@ -1,0 +1,298 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-09",
+ "lang": "ja",
+ "title": "迎撃ドローンがゲラン5を正面撃墜と発表、ジェット式の約8割を迎撃ほか",
+ "opening": [
+  {
+   "say": "おたラジオです。十二月九日水曜日、おはようございます。",
+   "show": "おたラジオです。12月9日水曜日、おはようございます。"
+  },
+  {
+   "say": "今日は軍事のニュースを五本、お届けします。",
+   "show": "今日は軍事のニュースを5本、お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "AI誘導の迎撃ドローン、ゲラン5を正面から撃墜と発表",
+   "points": [
+    "AI誘導の迎撃機が正面から交戦",
+    "映像は開発企業の提供",
+    "第三者の確認は未報道"
+   ],
+   "lines": [
+    {
+     "say": "まず、ウクライナの迎撃ドローンの話題です。",
+     "show": "まず、ウクライナの迎撃ドローンの話題です。"
+    },
+    {
+     "say": "ウクライナ国防省は十二月八日、AIで誘導する迎撃ドローンが、ロシアのジェット式ゲランファイブを撃墜したと発表しました。",
+     "show": "国防省は8日、AI誘導の迎撃機がジェット式ゲラン5を撃墜と発表。"
+    },
+    {
+     "say": "正面から向かい合って撃ち落としたということです。",
+     "show": "正面から向かい合って撃ち落としたということです。"
+    },
+    {
+     "say": "ふつうの迎撃ドローンは、後ろから追いかけて当てます。",
+     "show": "ふつうの迎撃ドローンは、後ろから追いかけて当てます。"
+    },
+    {
+     "say": "正面からなら、追いつく速さが要らない一方、狙う時間はごくわずかです。",
+     "show": "正面からなら、追いつく速さが要らない一方、狙う時間はごくわずかです。"
+    },
+    {
+     "say": "そこで、目標の発見と追跡、会う位置の予測を、AIが受け持つといいます。",
+     "show": "そこで、目標の発見と追跡、会う位置の予測を、AIが受け持つといいます。"
+    },
+    {
+     "say": "開発したのは、米国とウクライナの企業、ペレニアル・オートノミーです。",
+     "show": "開発したのは、米国とウクライナの企業、Perennial Autonomyです。"
+    },
+    {
+     "say": "政府系の技術拠点ブレイブワンは、機体はメロプスAS4だと説明しています。",
+     "show": "政府系の技術拠点Brave1は、機体はMerops AS4だと説明。"
+    },
+    {
+     "say": "ただし映像は開発企業が出したもので、第三者の確認は報じられていません。",
+     "show": "ただし映像は開発企業が出したもので、第三者の確認は報じられていません。"
+    },
+    {
+     "say": "交戦の日時や場所、部隊も公表されていません。",
+     "show": "交戦の日時や場所、部隊も公表されていません。"
+    },
+    {
+     "say": "ブレイブワンは、正面迎撃を開発する企業が二社あると説明しています。",
+     "show": "ブレイブワンは、正面迎撃を開発する企業が二社あると説明しています。"
+    },
+    {
+     "say": "時速四百キロ超の目標向けに、誘導装置を作るメーカーは七社だということです。",
+     "show": "時速四百キロ超の目標向けに、誘導装置を作るメーカーは七社だということです。"
+    }
+   ],
+   "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/",
+   "link": {
+    "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/",
+    "title": "AI-guided drone takes down Geran-5 head-on, Ukraine says",
+    "site": "The Kyiv Independent",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Geran-5_launch_-_9_May_2026.png/1280px-Geran-5_launch_-_9_May_2026.png"
+   }
+  },
+  {
+   "label": "総司令官「ジェット式の約8割を迎撃」",
+   "points": [
+    "総司令官が約8割と発言",
+    "プロペラ式は95％超",
+    "F-16がジェット式の約4割"
+   ],
+   "lines": [
+    {
+     "say": "次は、ジェット式ドローンの迎撃率です。",
+     "show": "次は、ジェット式ドローンの迎撃率です。"
+    },
+    {
+     "say": "ウクライナ軍のドラパティ総司令官が、記者団に語りました。",
+     "show": "ウクライナ軍のドラパティ総司令官が、記者団に語りました。"
+    },
+    {
+     "say": "ジェット式のシャヘド型は、少なくとも八割を無力化できているといいます。",
+     "show": "ジェット式のシャヘド型は、少なくとも八割を無力化できているといいます。"
+    },
+    {
+     "say": "残る二割も、防空部隊には深刻な状況だと述べました。",
+     "show": "残る二割も、防空部隊には深刻な状況だと述べました。"
+    },
+    {
+     "say": "ロシアは今夏の終わり以降、数千機のジェット式ドローンを使っています。",
+     "show": "ロシアは今夏の終わり以降、数千機のジェット式ドローンを使っています。"
+    },
+    {
+     "say": "プロペラ式のドローンは、九十五パーセント以上を迎撃できるそうです。",
+     "show": "プロペラ式のドローンは、九十五パーセント以上を迎撃できるそうです。"
+    },
+    {
+     "say": "ジェット式の撃墜のうち、約四割は、エフシックスティーンが担っているということです。",
+     "show": "ジェット式の撃墜のうち、約4割はF-16が担っているということです。"
+    },
+    {
+     "say": "一方で、F-16やミグに載せる空対空ミサイルの供給には問題があると述べました。",
+     "show": "一方で、F-16などの空対空ミサイルの供給に問題があると述べました。"
+    },
+    {
+     "say": "九月には、ゼレンスキー大統領が、約五十五パーセントを迎撃したと述べていました。",
+     "show": "九月には、ゼレンスキー大統領が、約五十五パーセントを迎撃したと述べていました。"
+    },
+    {
+     "say": "いずれもウクライナ側の発表で、数字は改善したとされています。",
+     "show": "いずれもウクライナ側の発表で、数字は改善したとされています。"
+    }
+   ],
+   "url": "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/",
+   "link": {
+    "url": "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/",
+    "title": "Ukraine now shooting down 80% of Russia's jet-powered drones, Drapatyi says",
+    "site": "The Kyiv Independent",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_%2833%29.jpg"
+   }
+  },
+  {
+   "label": "弾道ミサイルと無人機76機で夜間攻撃、50機撃墜と空軍",
+   "points": [
+    "ミサイル3種と無人機76機",
+    "無人機50機を撃墜・無力化",
+    "24か所に着弾"
+   ],
+   "lines": [
+    {
+     "say": "三つ目は、ロシアの夜間攻撃です。",
+     "show": "三つ目は、ロシアの夜間攻撃です。"
+    },
+    {
+     "say": "ウクライナ空軍によると、ロシアは十二月八日の夜、イスカンデルM、エスヨンヒャク、ジルコンのミサイルを使いました。",
+     "show": "ロシアは8日夜、イスカンデルM、S-400、ジルコンを使用。"
+    },
+    {
+     "say": "あわせて、シャヘド型の無人機七十六機も使われたということです。",
+     "show": "あわせて、シャヘド型の無人機76機も使われたということです。"
+    },
+    {
+     "say": "無人機は、すべてジェット式だったと伝えられています。",
+     "show": "無人機は、すべてジェット式だったと伝えられています。"
+    },
+    {
+     "say": "空軍は九日朝、七時三十分の時点で、五十機を撃墜か無力化したと発表しました。",
+     "show": "空軍は9日朝7時30分時点で、50機を撃墜か無力化したと発表。"
+    },
+    {
+     "say": "着弾は二十四か所で記録されました。",
+     "show": "着弾は二十四か所で記録されました。"
+    },
+    {
+     "say": "ミサイルの迎撃数は示されていません。",
+     "show": "ミサイルの迎撃数は示されていません。"
+    },
+    {
+     "say": "ロシア側の発表は、確認できていません。",
+     "show": "ロシア側の発表は、確認できていません。"
+    }
+   ],
+   "url": "https://www.ukrinform.net/rubric-ato/4193239-russian-ballistic-missile-and-drone-attack-on-ukraine-air-defenses-down-50-uavs-overnight.html",
+   "link": {
+    "url": "https://www.ukrinform.net/rubric-ato/4193239-russian-ballistic-missile-and-drone-attack-on-ukraine-air-defenses-down-50-uavs-overnight.html",
+    "title": "Russian ballistic missile and drone attack on Ukraine: Air defenses down 50 UAVs overnight",
+    "site": "Ukrinform",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Zirkon_03.12.2024.jpg"
+   }
+  },
+  {
+   "label": "オランダ、NATOのPURLに約3.8億ドルを拠出",
+   "points": [
+    "3.5億ユーロをPURLに拠出",
+    "具体的な装備は未公表",
+    "防空を優先"
+   ],
+   "lines": [
+    {
+     "say": "四つ目は、オランダの軍事支援です。",
+     "show": "四つ目は、オランダの軍事支援です。"
+    },
+    {
+     "say": "オランダの国防相が、十二月七日に発表しました。",
+     "show": "オランダの国防相が、十二月七日に発表しました。"
+    },
+    {
+     "say": "三億五千万ユーロ、約三億八千万ドルを、NATOのピュールに出すということです。",
+     "show": "3億5千万ユーロ、約3.8億ドルを、NATOのPURLに出すということです。"
+    },
+    {
+     "say": "ピュールは、米国製の兵器を、ウクライナ向けに買うための仕組みです。",
+     "show": "PURLは、米国製の兵器をウクライナ向けに買う仕組みです。"
+    },
+    {
+     "say": "具体的な装備は、公表されていません。",
+     "show": "具体的な装備は、公表されていません。"
+    },
+    {
+     "say": "ただし、防空を優先すると伝えられています。",
+     "show": "ただし、防空を優先すると伝えられています。"
+    },
+    {
+     "say": "国防相は、ほかの同盟国にも拠出を呼びかけました。",
+     "show": "国防相は、ほかの同盟国にも拠出を呼びかけました。"
+    },
+    {
+     "say": "この件は、報じているのが一つの情報源にとどまっています。",
+     "show": "報道は、このケースでは一つの情報源にとどまっています。"
+    }
+   ],
+   "url": "https://kyivindependent.com/we-will-not-leave-ukrainians-out-in-the-cold-netherlands-to-provide-380-million-in-military-aid-to-ukraine/",
+   "link": {
+    "url": "https://kyivindependent.com/we-will-not-leave-ukrainians-out-in-the-cold-netherlands-to-provide-380-million-in-military-aid-to-ukraine/",
+    "title": "'We will not leave Ukrainians out in the cold' — Netherlands to provide $380 million in military aid to Ukraine",
+    "site": "The Kyiv Independent",
+    "image": "https://assets.kyivindependent.com/content/images/2026/12/gettyimages-2283463441-612x612_20261208-015945_20261208-020152.jpg"
+   }
+  },
+  {
+   "label": "改良型ルータ巡航ミサイル、年内到着の見通しと製造元",
+   "points": [
+    "製造元Destinusが年内と説明",
+    "ブロック2は4月に試験",
+    "納入の確認は未報道"
+   ],
+   "lines": [
+    {
+     "say": "最後は、ウクライナの巡航ミサイルです。",
+     "show": "最後は、ウクライナの巡航ミサイルです。"
+    },
+    {
+     "say": "オランダ拠点の企業、デスティヌスの創業者が、英ガーディアン紙に語りました。",
+     "show": "オランダ拠点のDestinusの創業者が、英ガーディアン紙に語りました。"
+    },
+    {
+     "say": "改良型のルータ巡航ミサイルが、年末までにウクライナに届く見込みだといいます。",
+     "show": "改良型のルータ巡航ミサイルが、年末までにウクライナに届く見込みだといいます。"
+    },
+    {
+     "say": "この改良型は、ルータ ブロックツーと呼ばれています。",
+     "show": "この改良型は、ルータ・ブロック2と呼ばれています。"
+    },
+    {
+     "say": "同社は、四月二十三日に試験飛行が成功したと発表しています。",
+     "show": "同社は、四月二十三日に試験飛行が成功したと発表しています。"
+    },
+    {
+     "say": "ただし、時期は製造元の見通しです。",
+     "show": "ただし、時期は製造元の見通しです。"
+    },
+    {
+     "say": "ウクライナ側の確認や、納入の報告は伝えられていません。",
+     "show": "ウクライナ側の確認や、納入の報告は伝えられていません。"
+    },
+    {
+     "say": "十一月のクリミア大橋への攻撃でも、ルータが使われました。",
+     "show": "十一月のクリミア大橋への攻撃でも、ルータが使われました。"
+    },
+    {
+     "say": "同社は、ゼレンスキー大統領の発言を受けて、これを認めています。",
+     "show": "同社は、ゼレンスキー大統領の発言を受けて、これを認めています。"
+    }
+   ],
+   "url": "https://kyivindependent.com/ukraine-expected-to-receive-upgraded-ruta-cruise-missiles-by-years-end-manufacturer-says/",
+   "link": {
+    "url": "https://kyivindependent.com/ukraine-expected-to-receive-upgraded-ruta-cruise-missiles-by-years-end-manufacturer-says/",
+    "title": "Ukraine expected to receive upgraded Ruta cruise missiles by year's end, manufacturer says",
+    "site": "The Kyiv Independent",
+    "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2240947688_20261206-231843_20261206-231944.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "以上、おたラジオでした。今日も一日、お気をつけて。",
+   "show": "以上、おたラジオでした。今日も一日、お気をつけて。"
+  }
+ ],
+ "highlight": 0
+}
