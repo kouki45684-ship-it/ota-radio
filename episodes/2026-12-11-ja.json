@@ -1,0 +1,148 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-11",
+ "lang": "ja",
+ "title": "フランスがミラージュ追加供与、ジェット式ドローン87機の攻撃ほか",
+ "opening": [
+  {
+   "say": "おたラジオです。十二月十一日金曜日、おはようございます。",
+   "show": "おたラジオです。12月11日金曜日、おはようございます。"
+  },
+  {
+   "say": "今日は軍事のニュースを三本、お届けします。",
+   "show": "今日は軍事のニュースを3本、お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "フランスがミラージュ追加供与、アスター前倒しへ",
+   "points": [
+    "ミラージュ2000-5を追加供与",
+    "アスターの引き渡しを前倒し",
+    "機数や時期は非公表"
+   ],
+   "lines": [
+    {
+     "say": "まず、フランスの支援の話題です。",
+     "show": "まず、フランスの支援の話題です。"
+    },
+    {
+     "say": "ウクライナ国防省は、十二月九日にフマラ国防相とフランスのヴォートラン軍事相が協議したと発表しました。",
+     "show": "ウクライナ国防省は、9日にフマラ国防相と仏軍事相が協議したと発表しました。"
+    },
+    {
+     "say": "フランスがミラージュ二〇〇〇のー五戦闘機と、その弾薬を追加で引き渡したと説明しています。",
+     "show": "フランスがミラージュ2000-5と弾薬を追加で引き渡したと説明しています。"
+    },
+    {
+     "say": "また、サンプティー防空システム向けのアスター迎撃ミサイルの引き渡しを、早めるということです。",
+     "show": "SAMP/T向けのアスター迎撃ミサイルの引き渡しを、早めるということです。"
+    },
+    {
+     "say": "砲弾やAASMハンマー誘導爆弾の支援にも、触れたと伝えられています。",
+     "show": "砲弾やAASMハンマー誘導爆弾の支援にも触れたと伝えられています。"
+    },
+    {
+     "say": "機数や時期は明らかにされておらず、ウクライナ側の発表にもとづく情報です。",
+     "show": "機数や時期は不明で、ウクライナ側の発表にもとづく情報です。"
+    }
+   ],
+   "url": "https://united24media.com/war-in-ukraine/france-sends-more-mirage-jets-to-ukraine-accelerates-aster-missile-deliveries-25092",
+   "link": {
+    "url": "https://united24media.com/war-in-ukraine/france-sends-more-mirage-jets-to-ukraine-accelerates-aster-missile-deliveries-25092",
+    "title": "France Sends More Mirage Jets to Ukraine, Accelerates Aster Missile Deliveries",
+    "site": "UNITED24 Media",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mirage_2000_-_RIAT_2004_%282377770449%29.jpg/1280px-Mirage_2000_-_RIAT_2004_%282377770449%29.jpg"
+   }
+  },
+  {
+   "label": "ロシアがジェット式ドローン87機含む105機で攻撃",
+   "points": [
+    "ドローン105機、ジェット式87機",
+    "81機を撃墜か無力化と主張",
+    "数字は更新中の可能性"
+   ],
+   "lines": [
+    {
+     "say": "次は、ロシアの夜間攻撃です。",
+     "show": "次は、ロシアの夜間攻撃です。"
+    },
+    {
+     "say": "ウクライナ空軍によると、十二月九日の午後六時ごろから、ドローンによる攻撃が始まりました。",
+     "show": "ウクライナ空軍によると、9日の午後6時ごろから攻撃が始まりました。"
+    },
+    {
+     "say": "ドローンは百五機で、うち八十七機がジェット式のシャヘド型だったということです。",
+     "show": "ドローンは105機で、うち87機がジェット式のシャヘド型だったそうです。"
+    },
+    {
+     "say": "十日朝八時の時点で、八十一機を撃墜か無力化したと発表しています。",
+     "show": "10日朝8時の時点で、81機を撃墜か無力化したと発表しています。"
+    },
+    {
+     "say": "このうちジェット式のシャヘド型は、六十五機です。",
+     "show": "このうちジェット式のシャヘド型は、65機です。"
+    },
+    {
+     "say": "数字はその後も更新されており、ウクライナ側の発表のみで、独立した検証は確認できていません。",
+     "show": "数字は更新されており、ウクライナ側の発表のみで検証は未確認です。"
+    }
+   ],
+   "url": "https://www.kyivpost.com/post/92565",
+   "link": {
+    "url": "https://www.kyivpost.com/post/92565",
+    "title": "Russian Attacks Kill 2, Injure Dozens in Sloviansk and Chernihiv",
+    "site": "Kyiv Post",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_%2833%29.jpg/1280px-2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_%2833%29.jpg"
+   }
+  },
+  {
+   "label": "小型・高速・安価なロシア新兵器が防空の課題に",
+   "points": [
+    "ゲラン5など新型兵器が増加",
+    "遅いシャヘド向けの防空が課題",
+    "西側製部品の使用を主張"
+   ],
+   "lines": [
+    {
+     "say": "三つ目は、ロシアの新型兵器の話題です。",
+     "show": "三つ目は、ロシアの新型兵器の話題です。"
+    },
+    {
+     "say": "フランス24は、小型で速く、安価な兵器が、ウクライナの新たな脅威になっていると伝えました。",
+     "show": "フランス24は、小型で速く安価な兵器が新たな脅威だと伝えました。"
+    },
+    {
+     "say": "例として、ミサイルに近づいているゲラン5や、小型の巡航ミサイルのバンデロールを挙げています。",
+     "show": "例として、ミサイルに近いゲラン5や、小型巡航ミサイルのバンデロールを挙げました。"
+    },
+    {
+     "say": "空中から発射できるダンTは、製造費が約三十五パーセント安いと報じられています。",
+     "show": "空中発射できるダンTは、製造費が約35%安いと報じられています。"
+    },
+    {
+     "say": "米国のCSISの分析官は、民生品を使うため量産しやすく、ウクライナの防空は設計の見直しが要ると指摘しました。",
+     "show": "米CSISの分析官は、量産しやすく、防空の設計見直しが要ると指摘しました。"
+    },
+    {
+     "say": "ウクライナ軍情報部は、米国製やスイス製の部品が使われていると主張していますが、この記事以外の裏付けは確認できていません。",
+     "show": "軍情報部は米国製・スイス製部品の使用を主張。他の裏付けは未確認です。"
+    }
+   ],
+   "url": "https://france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine",
+   "link": {
+    "url": "https://france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine",
+    "title": "Small, fast and cheap: Why Russia's new weapons pose a growing threat to Ukraine",
+    "site": "France 24",
+    "image": "https://s.france24.com/media/display/4160a99a-f009-11f1-a733-7347ce762d59/w:1024/p:16x9/russia-missile.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "以上、おたラジオでした。今日も一日、お気をつけて。",
+   "show": "以上、おたラジオでした。今日も一日、お気をつけて。"
+  }
+ ],
+ "highlight": 0
+}
