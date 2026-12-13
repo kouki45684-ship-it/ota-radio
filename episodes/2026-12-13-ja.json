@@ -1,0 +1,217 @@
+{
+ "closing": [
+  {
+   "say": "以上、おたラジオでした。今日も一日、お気をつけて。",
+   "show": "以上、おたラジオでした。今日も一日、お気をつけて。"
+  }
+ ],
+ "date": "2026-12-13",
+ "format": "monoradio/news-1",
+ "highlight": 0,
+ "lang": "ja",
+ "news": [
+  {
+   "label": "ノヴゴロドのミサイル部品工場を攻撃",
+   "lines": [
+    {
+     "say": "まず、ロシア国内の工場への攻撃です。",
+     "show": "まず、ロシア国内の工場への攻撃です。"
+    },
+    {
+     "say": "ウクライナ国防省は十一日の夜、北西部ヴェリーキー・ノヴゴロドの電子部品工場、オーケービー・プラネタを攻撃したと発表しました。",
+     "show": "ウクライナ国防省は11日夜、北西部ノヴゴロドの電子部品工場を攻撃したと発表。"
+    },
+    {
+     "say": "国境から約七百キロ離れた場所で、敷地内で火災が起きたということです。",
+     "show": "国境から約700キロ離れた場所で、敷地内で火災が起きたということです。"
+    },
+    {
+     "say": "ノヴゴロド州の知事も、夜間のドローン攻撃で工業施設が被害を受け、死傷者はいないと述べました。",
+     "show": "州知事も工業施設の被害を認め、死傷者はいないと述べました。"
+    },
+    {
+     "say": "ただし知事は、工場の名前は出していません。",
+     "show": "ただし知事は、工場の名前は出していません。"
+    },
+    {
+     "say": "ウクライナ国防情報総局は、この工場がイスカンデル・エムの回路基板を作り、キンジャールの生産にも関わっているとしています。",
+     "show": "ウクライナ側は、イスカンデルMの基板などを作る工場だとしています。"
+    },
+    {
+     "say": "数日前の半導体工場に続き、ミサイル部品の電子工場への攻撃は二件目です。",
+     "show": "数日前の半導体工場に続き、ミサイル部品の電子工場への攻撃は2件目です。"
+    },
+    {
+     "say": "被害の大きさは、まだわかっていません。",
+     "show": "被害の大きさは、まだわかっていません。"
+    }
+   ],
+   "link": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Army2016demo-075.jpg",
+    "site": "Ukrinform",
+    "title": "Ukraine strikes Russian plant supplying electronics for Iskander and Kinzhal missiles",
+    "url": "https://www.ukrinform.net/rubric-ato/4194559-ukraine-strikes-russian-plant-supplying-electronics-for-iskander-and-kinzhal-missiles.html"
+   },
+   "points": [
+    "国境から約700kmの工場",
+    "州知事も被害を認める",
+    "部品生産はウクライナ側主張"
+   ],
+   "url": "https://www.ukrinform.net/rubric-ato/4194559-ukraine-strikes-russian-plant-supplying-electronics-for-iskander-and-kinzhal-missiles.html"
+  },
+  {
+   "label": "ジェット型ドローン98機が飛来",
+   "lines": [
+    {
+     "say": "次は、十二日の夜からのロシアのドローン攻撃です。",
+     "show": "次は、12日夜からのロシアのドローン攻撃です。"
+    },
+    {
+     "say": "ウクライナ空軍によると、十二日の午後六時から十三日の朝七時半までに、シャヘド型百五機が発射されました。",
+     "show": "空軍によると、12日夕方から13日朝までにシャヘド型105機が発射されました。"
+    },
+    {
+     "say": "うち九十八機が、速くて撃ち落としにくいジェット推進型だったということです。",
+     "show": "うち98機が、速くて撃ち落としにくいジェット推進型だったということです。"
+    },
+    {
+     "say": "おとりドローンも使われ、発射地点はロシア国内と占領下のクリミアだとしています。",
+     "show": "おとりドローンも使われ、発射地点はロシア国内と占領下のクリミアだとしています。"
+    },
+    {
+     "say": "八十機を撃墜または電子戦で無力化した一方、十八か所で着弾があったということです。",
+     "show": "80機を防いだ一方、18か所で着弾があったということです。"
+    },
+    {
+     "say": "朝の時点で、まだ約五機が飛行中だったとしています。",
+     "show": "朝の時点で、まだ約5機が飛行中だったとしています。"
+    },
+    {
+     "say": "ジェット型の割合は、数日前の攻撃よりもさらに高くなっています。",
+     "show": "ジェット型の割合は、数日前の攻撃よりもさらに高くなっています。"
+    },
+    {
+     "say": "空軍の発表のみで、独立した確認はされていません。",
+     "show": "空軍の発表のみで、独立した確認はされていません。"
+    }
+   ],
+   "link": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Geran_drones_stored_near_Tsymbulova.jpg",
+    "site": "Ukrinform",
+    "title": "Air defenses down 80 drones as Russia attacks Ukraine overnight",
+    "url": "https://www.ukrinform.net/rubric-ato/4194676-air-defenses-down-80-drones-as-russia-attacks-ukraine-overnight.html"
+   },
+   "points": [
+    "シャヘド型105機中98機",
+    "80機を撃墜・無力化と空軍",
+    "18か所で着弾"
+   ],
+   "url": "https://www.ukrinform.net/rubric-ato/4194676-air-defenses-down-80-drones-as-russia-attacks-ukraine-overnight.html"
+  },
+  {
+   "label": "小型ドローン「モルニヤ」1週間で7200機超",
+   "lines": [
+    {
+     "say": "三つ目は、前線近くで使われる小型ドローンの数です。",
+     "show": "三つ目は、前線近くで使われる小型ドローンの数です。"
+    },
+    {
+     "say": "ウクライナ参謀本部によると、五日から十一日の一週間で、ロシアは小型攻撃ドローン、モルニヤを七千二百機以上投入しました。",
+     "show": "参謀本部によると、1週間で小型ドローン「モルニヤ」を7200機超投入。"
+    },
+    {
+     "say": "一日平均で千機を超える計算です。",
+     "show": "1日平均で1000機を超える計算です。"
+    },
+    {
+     "say": "その九割あまりを、防空部隊や迎撃ドローンなどで防いだとしています。",
+     "show": "その9割あまりを、防空部隊や迎撃ドローンなどで防いだとしています。"
+    },
+    {
+     "say": "都市を狙うシャヘド型なども千七百三十八機発射され、千四百三十八機を撃墜または無力化したということです。",
+     "show": "シャヘド型なども1738機発射され、1438機を防いだということです。"
+    },
+    {
+     "say": "合わせて八千機を超えるドローンを無力化したと主張しています。",
+     "show": "合わせて8000機を超えるドローンを無力化したと主張しています。"
+    },
+    {
+     "say": "参謀本部の発表のみで、手段ごとの数は出ていません。",
+     "show": "参謀本部の発表のみで、手段ごとの数は出ていません。"
+    }
+   ],
+   "link": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Molniya-1_UAV.png",
+    "site": "Ukrinform",
+    "title": "Ukrainian air defenses neutralize over 8,000 Shahed and Molniya drones over past week",
+    "url": "https://www.ukrinform.net/rubric-ato/4194627-ukrainian-air-defenses-neutralize-over-8000-shahed-and-molniya-drones-over-past-week.html"
+   },
+   "points": [
+    "1日平均1000機超と参謀本部",
+    "9割あまりを防いだと主張",
+    "シャヘド型も1738機"
+   ],
+   "url": "https://www.ukrinform.net/rubric-ato/4194627-ukrainian-air-defenses-neutralize-over-8000-shahed-and-molniya-drones-over-past-week.html"
+  },
+  {
+   "label": "新兵器1500種類超、9割が国産と陸軍司令官",
+   "lines": [
+    {
+     "say": "最後は、ウクライナの兵器生産の話です。",
+     "show": "最後は、ウクライナの兵器生産の話です。"
+    },
+    {
+     "say": "陸軍のザイツ司令官は、今年に入って千五百種類を超える新しい兵器や装備が、軍への供給を認められたと述べました。",
+     "show": "陸軍司令官は、今年1500種類超の新兵器・装備を導入したと述べました。"
+    },
+    {
+     "say": "その約九十一パーセントが、国産だということです。",
+     "show": "その約91%が国産だということです。"
+    },
+    {
+     "say": "特に、空のドローンと地上ロボットの種類が、急速に増えているとしています。",
+     "show": "特に、空のドローンと地上ロボットの種類が、急速に増えているとしています。"
+    },
+    {
+     "say": "地上ロボットは、物資の輸送やけが人の搬送にも使われています。",
+     "show": "地上ロボットは、物資の輸送やけが人の搬送にも使われています。"
+    },
+    {
+     "say": "一方で司令官は、種類の数よりも、部隊で役に立ち、使いこなせて整備できるかが大事だと話しています。",
+     "show": "司令官は、数より前線で役に立つかが大事だと話しています。"
+    },
+    {
+     "say": "司令官の発言のみで、独立した確認はされていません。",
+     "show": "司令官の発言のみで、独立した確認はされていません。"
+    }
+   ],
+   "link": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Battle_of_Bakhmut_3.jpg",
+    "site": "Ukrinform",
+    "title": "More than 1,500 new weapon types introduced into armed forces this year, Zaits says",
+    "url": "https://www.ukrinform.net/rubric-ato/4194575-more-than-1500-new-weapon-types-introduced-into-armed-forces-this-year-zaits-says.html"
+   },
+   "points": [
+    "今年導入の新装備1500種類超",
+    "約91%が国産と司令官",
+    "数より実用性が大事とも"
+   ],
+   "url": "https://www.ukrinform.net/rubric-ato/4194575-more-than-1500-new-weapon-types-introduced-into-armed-forces-this-year-zaits-says.html"
+  }
+ ],
+ "opening": [
+  {
+   "say": "おたラジオです。十二月十三日日曜日、おはようございます。",
+   "show": "おたラジオです。12月13日日曜日、おはようございます。"
+  },
+  {
+   "say": "今日は軍事のニュースを四本、お届けします。",
+   "show": "今日は軍事のニュースを4本、お届けします。"
+  },
+  {
+   "say": "数字はどれも当事者の発表で、今後変わる可能性があります。",
+   "show": "数字はどれも当事者の発表で、今後変わる可能性があります。"
+  }
+ ],
+ "title": "ミサイル部品工場を攻撃、ジェット型ドローン98機ほか"
+}
