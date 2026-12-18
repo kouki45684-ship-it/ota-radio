@@ -1,0 +1,273 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-18",
+ "lang": "ja",
+ "title": "クリミア大橋がまた攻撃、無人機192機ほか",
+ "opening": [
+  {
+   "say": "おたラジオです。十二月十八日金曜日、おはようございます。",
+   "show": "おたラジオです。12月18日金曜日、おはようございます。"
+  },
+  {
+   "say": "今日は軍事のニュースを五本、お届けします。",
+   "show": "今日は軍事のニュースを5本、お届けします。"
+  },
+  {
+   "say": "数字の多くは当事者の発表や報道によるものです。",
+   "show": "数字の多くは当事者の発表や報道によるものです。"
+  },
+  {
+   "say": "今後、変わる可能性があります。",
+   "show": "今後、変わる可能性があります。"
+  }
+ ],
+ "news": [
+  {
+   "label": "クリミア大橋がまた攻撃、通行止め",
+   "points": [
+    "18日未明に攻撃、通行停止",
+    "被害の程度は未確認",
+    "鉄道用アーチが狙われた可能性"
+   ],
+   "lines": [
+    {
+     "say": "まず、クリミア大橋への攻撃です。",
+     "show": "まず、クリミア大橋への攻撃です。"
+    },
+    {
+     "say": "ロシアとクリミアを結ぶクリミア大橋が、十八日未明にまた攻撃を受けました。",
+     "show": "クリミア大橋が18日未明にまた攻撃を受けました。"
+    },
+    {
+     "say": "ロシアが任命したクリミアの首長、アクショーノフ氏は、橋が攻撃されたと発表し、通行を止めました。",
+     "show": "クリミアの首長は攻撃を発表し、通行を止めました。"
+    },
+    {
+     "say": "被害の詳しい内容は、示されていません。",
+     "show": "被害の詳しい内容は、示されていません。"
+    },
+    {
+     "say": "ケルチとタマンの間の近郊列車も一時運休しました。",
+     "show": "ケルチとタマンの間の近郊列車も一時運休しました。"
+    },
+    {
+     "say": "ロシア運輸省は、数時間で再開する見込みとしたと伝えられています。",
+     "show": "数時間で再開の見込みと伝えられています。"
+    },
+    {
+     "say": "ウクライナ側のテレグラム・チャンネルは、残っている鉄道用のアーチに着弾があったと伝えています。",
+     "show": "鉄道用アーチに着弾があったと伝えられています。"
+    },
+    {
+     "say": "ミサイルが使われた可能性も挙げられていますが、ウクライナ軍は発表していません。",
+     "show": "使われた兵器は確認されていません。"
+    },
+    {
+     "say": "十一月には、ミサイル攻撃で道路用アーチの一部が崩れていました。",
+     "show": "11月には道路用アーチの一部が崩れていました。"
+    }
+   ],
+   "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+   "link": {
+    "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+    "title": "Explosions heard near Crimean Bridge as Ukraine reportedly targets key crossing again",
+    "site": "The Kyiv Independent",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Kerch_Strait_Bridge%2C_2018-04-14.jpg"
+   }
+  },
+  {
+   "label": "無人機192機、うち131機がジェット式",
+   "points": [
+    "192機中131機がジェット式",
+    "153機を撃墜・無力化と空軍",
+    "19か所で着弾と発表"
+   ],
+   "lines": [
+    {
+     "say": "次は、ロシアによる無人機攻撃です。",
+     "show": "次は、ロシアによる無人機攻撃です。"
+    },
+    {
+     "say": "ウクライナ空軍によると、十七日夕方から十八日朝にかけて、無人機百九十二機で攻撃があったと発表しています。",
+     "show": "無人機192機で攻撃があったと空軍が発表しています。"
+    },
+    {
+     "say": "うち百三十一機が、速くて撃ち落としにくいジェット式のシャヘド型だったとしています。",
+     "show": "うち131機がジェット式シャヘドだったとしています。"
+    },
+    {
+     "say": "ほかに、ゲルベラや、おとりのパロディヤも使われたということです。",
+     "show": "ほかに、ゲルベラや、おとりのパロディヤも使われたということです。"
+    },
+    {
+     "say": "空軍は、十八日朝の時点で、ジェット式九十九機を含む百五十三機を撃墜、または無力化したと発表しました。",
+     "show": "153機を撃墜・無力化したと空軍が発表しました。"
+    },
+    {
+     "say": "十九か所で着弾し、九か所で破片が落下したとしています。",
+     "show": "19か所で着弾したと空軍が発表しています。"
+    },
+    {
+     "say": "朝の時点でも、最大十五機が上空にいたとされます。",
+     "show": "最大15機が上空にいたとされます。"
+    },
+    {
+     "say": "前夜より、ジェット式の数が大きく増えたということです。",
+     "show": "前夜より、ジェット式の数が大きく増えたということです。"
+    },
+    {
+     "say": "機数と撃墜数は、ウクライナ空軍の発表のみで、独立した確認はありません。",
+     "show": "数字は空軍の発表のみで、独立した確認はありません。"
+    }
+   ],
+   "url": "https://www.ukrinform.net/rubric-ato/4196563-air-defenses-down-153-of-192-russian-drones-launched-against-ukraine-overnight.html",
+   "link": {
+    "url": "https://www.ukrinform.net/rubric-ato/4196563-air-defenses-down-153-of-192-russian-drones-launched-against-ukraine-overnight.html",
+    "title": "Air defenses down 153 of 192 Russian drones launched against Ukraine overnight",
+    "site": "Ukrinform",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_%2833%29.jpg"
+   }
+  },
+  {
+   "label": "モロゾフ工場攻撃、イスカンデル250発に影響か",
+   "points": [
+    "参謀本部の主張のみ",
+    "工場が4か月停止と主張",
+    "独立した確認はない"
+   ],
+   "lines": [
+    {
+     "say": "三つ目は、ロシアのミサイル工場への攻撃です。",
+     "show": "三つ目は、ロシアのミサイル工場への攻撃です。"
+    },
+    {
+     "say": "ウクライナ軍参謀本部は、十二月一日にロシアのモロゾフ工場を攻撃したと発表しました。",
+     "show": "12月1日にモロゾフ工場を攻撃したと発表しました。"
+    },
+    {
+     "say": "この工場は、弾道ミサイル、イスカンデル・エムのエンジンに使う固体燃料や爆薬を作っているとされます。",
+     "show": "イスカンデルの固体燃料などを作る工場とされます。"
+    },
+    {
+     "say": "参謀本部は、工場が四か月ほど完全に止まったと主張しています。",
+     "show": "工場が4か月ほど止まったと主張しています。"
+    },
+    {
+     "say": "イスカンデル二百五十発と、大陸間弾道ミサイル、ヤルスの発注分の生産計画が狂ったとしています。",
+     "show": "イスカンデル250発などの計画が狂ったとしています。"
+    },
+    {
+     "say": "ロシアは生産をほかへ移す計画だと、参謀本部は主張しています。",
+     "show": "ロシアは生産をほかへ移す計画だと、参謀本部は主張しています。"
+    },
+    {
+     "say": "ただし、弾道ミサイル攻撃が完全に止まるわけではないとも認めています。",
+     "show": "ただし、弾道ミサイル攻撃が完全に止まるわけではないとも認めています。"
+    },
+    {
+     "say": "被害の大きさはウクライナ側の主張で、独立した確認はありません。",
+     "show": "被害の大きさはウクライナ側の主張で、独立した確認はありません。"
+    }
+   ],
+   "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
+   "link": {
+    "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
+    "title": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says",
+    "site": "The Kyiv Independent",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Army2016demo-075.jpg"
+   }
+  },
+  {
+   "label": "ヘルシングのHX-2、約6000機の注文と報道",
+   "points": [
+    "南ドイツ新聞の報道",
+    "2027年から引き渡し予定",
+    "会社はコメントを控える"
+   ],
+   "lines": [
+    {
+     "say": "四つ目は、ドイツの攻撃用ドローンです。",
+     "show": "四つ目は、ドイツの攻撃用ドローンです。"
+    },
+    {
+     "say": "南ドイツ新聞によると、ドイツが費用を出し、ヘルシング社の攻撃用ドローン、エイチエックス・ツー、およそ六千機の注文が出されたと伝えられています。",
+     "show": "HX-2およそ6000機の注文と伝えられています。"
+    },
+    {
+     "say": "引き渡しは、二千二十七年に始まる予定だと報じられています。",
+     "show": "引き渡しは2027年開始予定と報じられています。"
+    },
+    {
+     "say": "エイチエックス・ツーは、目標の上空で待ってから突っ込む、徘徊型弾薬です。",
+     "show": "HX-2は徘徊型弾薬とされます。"
+    },
+    {
+     "say": "ヘルシング社はコメントを控え、ドイツ政府の正式な発表はありません。",
+     "show": "ヘルシング社はコメントを控え、ドイツ政府の正式な発表はありません。"
+    },
+    {
+     "say": "注文額も、報道によって数字が異なります。",
+     "show": "注文額も、報道によって数字が異なります。"
+    },
+    {
+     "say": "ロシアの電子戦で通信が妨げられたなどの問題を指摘する報道もあるということです。",
+     "show": "電子戦の問題を指摘する報道もあります。"
+    }
+   ],
+   "url": "https://www.globalbankingandfinance.com/germanys-helsing-supply-ukraine-6-000-drones-sueddeutsche/",
+   "link": {
+    "url": "https://www.globalbankingandfinance.com/germanys-helsing-supply-ukraine-6-000-drones-sueddeutsche/",
+    "title": "Germany's Helsing to supply Ukraine with 6,000 drones, Sueddeutsche reports",
+    "site": "Global Banking & Finance Review"
+   }
+  },
+  {
+   "label": "スウェーデン、7億1500万クローナの追加支援",
+   "points": [
+    "総額7億1500万クローナ",
+    "大部分はチェコ弾薬枠へ",
+    "グリペンの弾薬も含む"
+   ],
+   "lines": [
+    {
+     "say": "最後は、スウェーデンの追加軍事支援です。",
+     "show": "最後は、スウェーデンの追加軍事支援です。"
+    },
+    {
+     "say": "スウェーデン政府は、ウクライナへ七億千五百万クローナの追加支援を発表しました。",
+     "show": "7億1500万クローナの追加支援を発表しました。"
+    },
+    {
+     "say": "その大部分、およそ五億八千五百万クローナを、チェコが中心になって弾薬を買い集める枠組みに出します。",
+     "show": "約5億8500万クローナをチェコの枠組みへ出します。"
+    },
+    {
+     "say": "スウェーデンが供与したグリペン戦闘機の弾薬も、このお金で買うということです。",
+     "show": "グリペン戦闘機の弾薬も含まれます。"
+    },
+    {
+     "say": "およそ八千万クローナは、ナトーの支援調整の基金へ出されます。",
+     "show": "約8000万クローナはNATOの基金へ出されます。"
+    },
+    {
+     "say": "ジェット式の攻撃ドローンなどへの守りを助けることが目的とされます。",
+     "show": "ジェット式の攻撃ドローンなどへの守りを助けることが目的とされます。"
+    }
+   ],
+   "url": "https://en.interfax.com.ua/news/general/1254489.html",
+   "link": {
+    "url": "https://en.interfax.com.ua/news/general/1254489.html",
+    "title": "Sweden allocates SEK 715 million in military aid to Ukraine",
+    "site": "Interfax-Ukraine",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/JAS_Gripen_a_%28cropped%29.jpg"
+   }
+  }
+ ],
+ "highlight": 0,
+ "closing": [
+  {
+   "say": "以上、おたラジオでした。今日も一日、お気をつけて。",
+   "show": "以上、おたラジオでした。今日も一日、お気をつけて。"
+  }
+ ]
+}
