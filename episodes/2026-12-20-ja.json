@@ -1,0 +1,225 @@
+{
+ "closing": [
+  {
+   "say": "以上、おたラジオでした。今日も一日、お気をつけて。",
+   "show": "以上、おたラジオでした。今日も一日、お気をつけて。"
+  }
+ ],
+ "date": "2026-12-20",
+ "format": "monoradio/news-1",
+ "highlight": 0,
+ "lang": "ja",
+ "news": [
+  {
+   "label": "無人機311機、うち125機がジェット型と発表",
+   "lines": [
+    {
+     "say": "まず、ロシアによる夜間の無人機攻撃です。",
+     "show": "まず、ロシアによる夜間の無人機攻撃です。"
+    },
+    {
+     "say": "ウクライナ空軍は、十九日夜から二十日朝にかけて、ロシアが攻撃型の無人機三百十一機を発射したと発表しています。",
+     "show": "無人機311機を発射したと空軍が発表しています。"
+    },
+    {
+     "say": "そのうち百二十五機が、速いジェットエンジン型のシャヘド系だったということです。",
+     "show": "うち125機がジェット型だったということです。"
+    },
+    {
+     "say": "朝七時半の時点で、ジェット型百十機を含む二百三十機を撃墜、または無力化したとしています。",
+     "show": "朝7時半時点で230機を撃墜・無力化としています。"
+    },
+    {
+     "say": "一方で、まだ最大六十機が飛行中だったとしています。",
+     "show": "まだ最大60機が飛行中だったとしています。"
+    },
+    {
+     "say": "発射地点は、ロシアのクルスク、オリョール、ミレロヴォ、シャタロヴォとされています。",
+     "show": "発射地点はクルスクなどロシア国内とされています。"
+    },
+    {
+     "say": "キーウでは、落ちた破片で車が壊れ、一人がけがをしたと伝えられています。",
+     "show": "キーウでは破片で車が壊れ、1人がけがと伝えられています。"
+    },
+    {
+     "say": "機数などの数字は、ウクライナ空軍の発表による速報値です。",
+     "show": "数字は空軍発表による速報値です。"
+    }
+   ],
+   "link": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_%2833%29.jpg",
+    "site": "LB.ua",
+    "title": "Russia launches 311 drones at Ukraine in overnight attack",
+    "url": "https://en.lb.ua/news/2026/12/20/55402_russia_attacks_ukraine_311.html"
+   },
+   "points": [
+    "無人機311機と空軍発表",
+    "125機がジェット型",
+    "230機を無力化と発表"
+   ],
+   "url": "https://en.lb.ua/news/2026/12/20/55402_russia_attacks_ukraine_311.html"
+  },
+  {
+   "label": "クリミア大橋にふたたび攻撃、鉄道が停止",
+   "lines": [
+    {
+     "say": "次は、クリミア大橋への攻撃です。",
+     "show": "次は、クリミア大橋への攻撃です。"
+    },
+    {
+     "say": "ロシアとクリミアを結ぶクリミア大橋で、二十日未明にふたたび攻撃が報告され、鉄道が止まりました。",
+     "show": "20日未明にふたたび攻撃が報告され、鉄道が止まりました。"
+    },
+    {
+     "say": "十八日に続くもので、ケルチでは爆発や防空射撃が報告されています。",
+     "show": "18日に続き、ケルチで爆発や防空射撃が報告されています。"
+    },
+    {
+     "say": "ロシア運輸省は、無人機による攻撃のあと、点検のため止めたとしています。",
+     "show": "ロシア運輸省は点検のため止めたとしています。"
+    },
+    {
+     "say": "旅客列車四本が遅れたと伝えられています。",
+     "show": "旅客列車4本が遅れたと伝えられています。"
+    },
+    {
+     "say": "クリミアの占領当局は、二百以上の無人機とミサイルが橋を狙ったと主張しています。",
+     "show": "200以上の無人機とミサイルが狙ったと主張しています。"
+    },
+    {
+     "say": "ただ、橋の被害の程度ははっきりしていません。",
+     "show": "ただ、橋の被害の程度ははっきりしていません。"
+    },
+    {
+     "say": "ウクライナ政府の公式な確認もありません。",
+     "show": "ウクライナ政府の公式な確認もありません。"
+    }
+   ],
+   "link": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Kerch_Strait_Bridge%2C_2018-04-14.jpg",
+    "site": "The Kyiv Independent",
+    "title": "Rail traffic suspended on Crimean Bridge amid reports of renewed attack",
+    "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/"
+   },
+   "points": [
+    "20日未明にふたたび攻撃",
+    "旅客列車4本が遅れ",
+    "橋の被害程度は未確認"
+   ],
+   "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/"
+  },
+  {
+   "label": "L-39スカイフォックス4機をドローン狩り仕様で発注と大使",
+   "lines": [
+    {
+     "say": "三つ目は、ウクライナのドローン迎撃機です。",
+     "show": "三つ目は、ウクライナのドローン迎撃機です。"
+    },
+    {
+     "say": "ウクライナの駐チェコ大使は、チェコ製の小型ジェット機、エル三十九スカイフォックス四機の契約を結んだと述べました。",
+     "show": "L-39スカイフォックス4機の契約を結んだと大使が述べました。"
+    },
+    {
+     "say": "無人機を落とすための特別仕様だと伝えられています。",
+     "show": "無人機を落とすための特別仕様だと伝えられています。"
+    },
+    {
+     "say": "七発入りのポッドに入った、レーザー誘導の七十ミリロケットなどを積めるということです。",
+     "show": "70ミリのレーザー誘導ロケットなどを積めるということです。"
+    },
+    {
+     "say": "機関銃や機関砲のポッド、目標を探す光学センサーも積めるとされています。",
+     "show": "機関砲のポッドや光学センサーも積めるとされています。"
+    },
+    {
+     "say": "高価な戦闘機、エフ十六を無人機の迎撃に使うのは費用が見合わないため、その補いという位置づけです。",
+     "show": "F-16の迎撃は費用が見合わず、その補いという位置づけです。"
+    },
+    {
+     "say": "引き渡しの時期は、書かれていません。",
+     "show": "引き渡しの時期は、書かれていません。"
+    },
+    {
+     "say": "契約の話は、大使のインタビューを伝えた一つの報道によるものです。",
+     "show": "契約は大使の話を伝えた1つの報道によるものです。"
+    }
+   ],
+   "link": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Foto_Aero_Vodochody_L-39_SkyFox_2.png",
+    "site": "Militarnyi",
+    "title": "Ukraine Ordered Four L-39 Skyfox Aircraft in Anti-Drone Configuration",
+    "url": "https://militarnyi.com/en/news/ukraine-ordered-four-l-39-skyfox-aircraft-in-anti-drone-configuration/"
+   },
+   "points": [
+    "L-39を4機発注と大使",
+    "無人機を落とす特別仕様",
+    "引き渡し時期は不明"
+   ],
+   "url": "https://militarnyi.com/en/news/ukraine-ordered-four-l-39-skyfox-aircraft-in-anti-drone-configuration/"
+  },
+  {
+   "label": "軍用ヘリ工場ロストヴェルトルに無人機攻撃か",
+   "lines": [
+    {
+     "say": "最後は、ロシアの軍用ヘリコプター工場への攻撃です。",
+     "show": "最後は、ロシアの軍用ヘリコプター工場への攻撃です。"
+    },
+    {
+     "say": "ロシア南部ロストフ・ナ・ドヌで十九日夜、無人機攻撃があったと伝えられています。",
+     "show": "19日夜、ロストフ・ナ・ドヌで無人機攻撃と伝えられています。"
+    },
+    {
+     "say": "軍用ヘリコプター工場、ロストヴェルトルの生産区画に当たった可能性があるということです。",
+     "show": "ロストヴェルトルの生産区画に当たった可能性があります。"
+    },
+    {
+     "say": "ロストフ州知事は、州の上空で四十機以上を撃ち落としたと主張しています。",
+     "show": "州知事は40機以上を撃ち落としたと主張しています。"
+    },
+    {
+     "say": "この工場では、攻撃ヘリ、エムアイ二十八や、大型輸送ヘリ、エムアイ二十六などを作っています。",
+     "show": "Mi-28やMi-26などを作る工場です。"
+    },
+    {
+     "say": "被害の程度ははっきりしていません。",
+     "show": "被害の程度ははっきりしていません。"
+    },
+    {
+     "say": "ロシア側もウクライナ側も、工場への攻撃については発表していません。",
+     "show": "両当局とも工場への攻撃は発表していません。"
+    }
+   ],
+   "link": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Rostvertol_Helicopter_Plant.jpeg",
+    "site": "Militarnyi",
+    "title": "Drones Attack Rostvertol—One of Russia’s Largest Military Helicopter Manufacturers",
+    "url": "https://militarnyi.com/en/news/drones-attack-rostvertol-one-of-russias-largest-military-helicopter-manufacturers/"
+   },
+   "points": [
+    "19日夜に無人機攻撃",
+    "工場に当たった可能性",
+    "被害の程度は不明"
+   ],
+   "url": "https://militarnyi.com/en/news/drones-attack-rostvertol-one-of-russias-largest-military-helicopter-manufacturers/"
+  }
+ ],
+ "opening": [
+  {
+   "say": "おたラジオです。十二月二十日日曜日、おはようございます。",
+   "show": "おたラジオです。12月20日日曜日、おはようございます。"
+  },
+  {
+   "say": "今日は軍事のニュースを四本、お届けします。",
+   "show": "今日は軍事のニュースを4本、お届けします。"
+  },
+  {
+   "say": "数字の多くは当事者の発表や報道によるものです。",
+   "show": "数字の多くは当事者の発表や報道によるものです。"
+  },
+  {
+   "say": "今後、変わる可能性があります。",
+   "show": "今後、変わる可能性があります。"
+  }
+ ],
+ "title": "無人機311機と発表、クリミア大橋また停止ほか"
+}
