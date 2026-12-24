@@ -1,0 +1,346 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-24",
+ "lang": "ja",
+ "title": "停戦直前の攻撃で17人死亡とAP通信、クリスマス停戦が始まるほか",
+ "opening": [
+  {
+   "say": "おたラジオです。十二月二十四日木曜日、おはようございます。",
+   "show": "おたラジオです。12月24日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は軍事のニュースを五本、お届けします。",
+   "show": "今日は軍事のニュースを5本、お届けします。"
+  },
+  {
+   "say": "当事者の発表や報道によるもので、今後、変わる可能性があります。",
+   "show": "当事者の発表や報道によるもので、今後、変わる可能性があります。"
+  }
+ ],
+ "news": [
+  {
+   "label": "停戦直前の攻撃、弾道ミサイル36発と発表",
+   "points": [
+    "巡航ミサイルなど40発",
+    "無人機は240機以上",
+    "17人死亡とAP通信"
+   ],
+   "lines": [
+    {
+     "say": "まず、きのうもお伝えした、ロシアによる大規模攻撃の続報です。",
+     "show": "まず、きのうもお伝えした、ロシアによる大規模攻撃の続報です。"
+    },
+    {
+     "say": "攻撃は二十二日の夜から、二十三日の日中まで続きました。",
+     "show": "攻撃は22日の夜から、23日の日中まで続きました。"
+    },
+    {
+     "say": "ゼレンスキー大統領は、弾道ミサイル三十六発が使われたと発表しています。",
+     "show": "ゼレンスキー大統領は、弾道ミサイル36発が使われたと発表しています。"
+    },
+    {
+     "say": "ほかに、巡航ミサイルなど四十発と、無人機二百四十機以上だとしています。",
+     "show": "ほかに、巡航ミサイルなど40発と、無人機240機以上だとしています。"
+    },
+    {
+     "say": "エーピー通信は、十七人が亡くなったと伝えています。",
+     "show": "AP通信は、17人が亡くなったと伝えています。"
+    },
+    {
+     "say": "ウクライナ空軍は、二十三日午後二時までの速報値を発表しました。",
+     "show": "ウクライナ空軍は、23日午後2時までの速報値を発表しました。"
+    },
+    {
+     "say": "巡航ミサイルのケーエイチ百一は、三十六発のうち三十三発を防いだとしています。",
+     "show": "巡航ミサイルKh-101は、36発のうち33発を防いだとしています。"
+    },
+    {
+     "say": "無人機は二百四十三機のうち二百一機を、撃墜または無力化したとしています。",
+     "show": "無人機は243機のうち201機を、撃墜または無力化したとしています。"
+    },
+    {
+     "say": "二百四十三機のうち百八十機は、ジェット型だったということです。",
+     "show": "243機のうち180機は、ジェット型だったということです。"
+    },
+    {
+     "say": "一方、大統領は、迎撃ミサイルが足りず、弾道ミサイルを防ぐのは難しいと訴えています。",
+     "show": "大統領は、迎撃ミサイル不足で、弾道ミサイルを防ぐのは難しいとしています。"
+    },
+    {
+     "say": "ウクライナ国防省は、パトリオット用のミサイルを急いで渡すよう、支援国に求めました。",
+     "show": "国防省は、パトリオット用ミサイルを急いで渡すよう支援国に求めました。"
+    }
+   ],
+   "url": "https://militarnyi.com/en/news/ukrainian-air-defenses-intercepted-92-of-cruise-missiles-and-84-of-jet-powered-shahed-drones-during-russian-attack-on-december-22-23/",
+   "link": {
+    "url": "https://militarnyi.com/en/news/ukrainian-air-defenses-intercepted-92-of-cruise-missiles-and-84-of-jet-powered-shahed-drones-during-russian-attack-on-december-22-23/",
+    "title": "Ukrainian Air Defenses Intercepted 92% of Cruise Missiles and 84% of Jet-Powered Shahed Drones During Russian Attack on December 22-23",
+    "site": "Militarnyi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/H101_missile.jpg"
+   }
+  },
+  {
+   "label": "スペースX、スターリンク制限の理由を説明",
+   "points": [
+    "時速約130キロが上限",
+    "無人機への無許可使用",
+    "ウクライナ側は反論"
+   ],
+   "lines": [
+    {
+     "say": "二つ目は、衛星通信のスターリンクです。",
+     "show": "二つ目は、衛星通信のスターリンクです。"
+    },
+    {
+     "say": "スペースエックスは、ウクライナでの利用を制限した理由を説明しました。",
+     "show": "スペースXは、ウクライナでの利用を制限した理由を説明しました。"
+    },
+    {
+     "say": "制限したのは、端末が移動する速さです。",
+     "show": "制限したのは、端末が移動する速さです。"
+    },
+    {
+     "say": "十月に、時速およそ百三十キロを上限にしたとしています。",
+     "show": "10月に、時速約130キロを上限にしたとしています。"
+    },
+    {
+     "say": "無人機への無許可の使用が、広く見つかったためだと説明しています。",
+     "show": "無人機への無許可の使用が、広く見つかったためだと説明しています。"
+    },
+    {
+     "say": "その多くは、小売店で買われた小型の端末だったということです。",
+     "show": "その多くは、小売店で買われた小型の端末だったということです。"
+    },
+    {
+     "say": "会社は、契約で認めているのは陸と海での使用だけだと主張しています。",
+     "show": "会社は、契約で認めているのは陸と海での使用だけだと主張しています。"
+    },
+    {
+     "say": "上限は、ウクライナが管理する地域では、すでに解除したとしています。",
+     "show": "上限は、ウクライナが管理する地域では、すでに解除したとしています。"
+    },
+    {
+     "say": "ロシアの支配地域では、いまも続けているということです。",
+     "show": "ロシアの支配地域では、いまも続けているということです。"
+    },
+    {
+     "say": "これに対し、在米ウクライナ大使館の外交官は反論しています。",
+     "show": "一方、在米ウクライナ大使館の外交官は反論しています。"
+    },
+    {
+     "say": "低速で飛ぶ機体での使用も、契約に含まれると理解しているという内容です。",
+     "show": "低速で飛ぶ機体での使用も、契約に含まれると理解しているという内容です。"
+    },
+    {
+     "say": "大使館は、事前の知らせもなかったとしています。",
+     "show": "大使館は、事前の知らせもなかったとしています。"
+    },
+    {
+     "say": "契約の中身をめぐり、双方の説明は食い違っています。",
+     "show": "契約の中身をめぐり、双方の説明は食い違っています。"
+    }
+   ],
+   "url": "https://militarnyi.com/en/news/spacex-restricts-starlink-use-in-ukraine-over-unauthorized-deployment-of-terminals-on-drones/",
+   "link": {
+    "url": "https://militarnyi.com/en/news/spacex-restricts-starlink-use-in-ukraine-over-unauthorized-deployment-of-terminals-on-drones/",
+    "title": "SpaceX Restricts Starlink Use in Ukraine Over “Unauthorized” Deployment of Terminals on Drones",
+    "site": "Militarnyi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg"
+   }
+  },
+  {
+   "label": "迎撃兵器をウクライナで生産へ、仏国防相",
+   "points": [
+    "10か国と企業が協力",
+    "生産は2027年の予定",
+    "具体的な機種は不明"
+   ],
+   "lines": [
+    {
+     "say": "三つ目は、迎撃用の兵器をウクライナ国内で作る計画です。",
+     "show": "三つ目は、迎撃用の兵器をウクライナ国内で作る計画です。"
+    },
+    {
+     "say": "フランスのヴォートラン国防相が二十三日、地元メディアで述べたと伝えられています。",
+     "show": "仏ヴォートラン国防相が23日、地元メディアで述べたと伝えられています。"
+    },
+    {
+     "say": "ロシアの無人機やミサイルを、撃ち落とすための兵器です。",
+     "show": "ロシアの無人機やミサイルを、撃ち落とすための兵器です。"
+    },
+    {
+     "say": "七月十三日に十か国と企業を集め、協力することで合意していたということです。",
+     "show": "7月13日に10か国と企業を集め、協力で合意していたということです。"
+    },
+    {
+     "say": "最初の試験は来年の初め、生産は来年中の予定だとしています。",
+     "show": "最初の試験は来年の初め、生産は来年中の予定だとしています。"
+    },
+    {
+     "say": "どの機種を作るのかは、伝えられていません。",
+     "show": "どの機種を作るのかは、伝えられていません。"
+    },
+    {
+     "say": "同じ七月十三日には、弾道ミサイルを防ぐための国の連合も、パリで発足しています。",
+     "show": "同じ7月13日、弾道ミサイルを防ぐ国の連合もパリで発足しています。"
+    },
+    {
+     "say": "この連合が進める迎撃システム、フレイヤは、最初の試験が来年半ばと報じられています。",
+     "show": "連合が進める「フレイヤ」は、最初の試験が来年半ばと報じられています。"
+    },
+    {
+     "say": "国防相の話と同じ計画なのかは、はっきりしていません。",
+     "show": "国防相の話と同じ計画なのかは、はっきりしていません。"
+    }
+   ],
+   "url": "https://euromaidanpress.com/2026/12/23/france-gathers-10-countries-and-companies-to-make-interceptors-in-ukraine-instead-of-just-shipping-them-production-starts-in-2027/",
+   "link": {
+    "url": "https://euromaidanpress.com/2026/12/23/france-gathers-10-countries-and-companies-to-make-interceptors-in-ukraine-instead-of-just-shipping-them-production-starts-in-2027/",
+    "title": "France gathers 10 countries and companies to make interceptors in Ukraine instead of just shipping them. Production starts in 2027",
+    "site": "Euromaidan Press",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Portrait_officiel_de_Catherine_Vautrin_-_%C2%A9ECPAD_%28cropped%29.jpg/960px-Portrait_officiel_de_Catherine_Vautrin_-_%C2%A9ECPAD_%28cropped%29.jpg"
+   }
+  },
+  {
+   "label": "クリスマス停戦が始まる、直前まで無人機攻撃",
+   "points": [
+    "すべての兵器が対象",
+    "48時間続く予定",
+    "ロシアは違反346件と主張"
+   ],
+   "lines": [
+    {
+     "say": "四つ目は、クリスマスの停戦です。",
+     "show": "四つ目は、クリスマスの停戦です。"
+    },
+    {
+     "say": "日本時間のきょう午前六時一分に始まり、四十八時間続く予定です。",
+     "show": "日本時間のきょう午前6時1分に始まり、48時間続く予定です。"
+    },
+    {
+     "say": "ウクライナ軍は、全土と黒海で、すべての種類の兵器が対象だとしています。",
+     "show": "ウクライナ軍は、全土と黒海で、すべての種類の兵器が対象だとしています。"
+    },
+    {
+     "say": "年末年始と一月の初めにも、四十八時間ずつ予定されています。",
+     "show": "年末年始と1月の初めにも、48時間ずつ予定されています。"
+    },
+    {
+     "say": "ただ、攻撃は停戦の直前まで続きました。",
+     "show": "ただ、攻撃は停戦の直前まで続きました。"
+    },
+    {
+     "say": "ウクライナ空軍は、直前の五時間に無人機五十二機が飛んできたと発表しています。",
+     "show": "ウクライナ空軍は、直前の5時間に無人機52機が使われたと発表しています。"
+    },
+    {
+     "say": "四十機を防いだものの、七か所で着弾したとしています。",
+     "show": "40機を防いだものの、7か所で着弾したとしています。"
+    },
+    {
+     "say": "ロシア国防省も、停戦の前に無人機四百十一機を撃ち落としたと発表しています。",
+     "show": "ロシア国防省も、停戦前に無人機411機を撃ち落としたと発表しています。"
+    },
+    {
+     "say": "長距離巡航ミサイルのフラミンゴも、一発撃ち落としたとしています。",
+     "show": "長距離巡航ミサイル「フラミンゴ」も、1発撃ち落としたとしています。"
+    },
+    {
+     "say": "さらに、停戦後にウクライナ側の違反が三百四十六件あったと主張しています。",
+     "show": "さらに、停戦後にウクライナ側の違反が346件あったと主張しています。"
+    },
+    {
+     "say": "証拠は示していないと、ウクライナのメディアは伝えています。",
+     "show": "証拠は示していないと、ウクライナのメディアは伝えています。"
+    },
+    {
+     "say": "ウクライナ海軍は、けさの時点で、ドニプロ川沿いの方面では違反を確認していないとしています。",
+     "show": "ウクライナ海軍は、ドニプロ川方面で朝までに違反はなかったとしています。"
+    },
+    {
+     "say": "いずれも当事者の発表で、独立した確認はとれていません。",
+     "show": "いずれも当事者の発表で、独立した確認はとれていません。"
+    }
+   ],
+   "url": "https://unn.ua/news/okhopliuie-vsiu-terytoriiu-ukrainy-ta-poshyriuietsia-na-vsi-typy-ozbroiennia-u-henshtabi-zrobyly-zaiavu-pro-prypynennia-vohniu",
+   "link": {
+    "url": "https://unn.ua/news/okhopliuie-vsiu-terytoriiu-ukrainy-ta-poshyriuietsia-na-vsi-typy-ozbroiennia-u-henshtabi-zrobyly-zaiavu-pro-prypynennia-vohniu",
+    "title": "Охоплює всю територію України та поширюється на всі типи озброєння - у Генштабі зробили заяву про припинення вогню",
+    "site": "УНН",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Ukrainian_FP-5_Flamingo_long-range_cruise_missile_by_Fire_Point_at_MSPO_2026_in_Kielce.jpg/1280px-Ukrainian_FP-5_Flamingo_long-range_cruise_missile_by_Fire_Point_at_MSPO_2026_in_Kielce.jpg"
+   }
+  },
+  {
+   "label": "機関銃を載せた地上ロボット、2社が発表",
+   "points": [
+    "重機関銃型と擲弾銃型",
+    "最大70キロ走行と公表",
+    "2月から受注の予定"
+   ],
+   "lines": [
+    {
+     "say": "最後は、武器を載せた地上ロボットです。",
+     "show": "最後は、武器を載せた地上ロボットです。"
+    },
+    {
+     "say": "ウクライナの企業二社が、シンバ・ドロイドという無人車両を発表しました。",
+     "show": "ウクライナの企業2社が、無人車両「SIMBA Droid」を発表しました。"
+    },
+    {
+     "say": "車輪で走る輸送用のロボットに、遠隔操作の銃座を載せたものです。",
+     "show": "車輪で走る輸送用のロボットに、遠隔操作の銃座を載せたものです。"
+    },
+    {
+     "say": "種類は二つあります。",
+     "show": "種類は2つあります。"
+    },
+    {
+     "say": "一つは、口径十二・七ミリの重機関銃を積みます。",
+     "show": "1つは、口径12.7ミリの重機関銃を積みます。"
+    },
+    {
+     "say": "もう一つは、四十ミリの自動てきだん銃を積みます。",
+     "show": "もう1つは、40ミリの自動擲弾銃を積みます。"
+    },
+    {
+     "say": "会社は、走行距離が最大七十キロ、最高速度は時速十二キロだと発表しています。",
+     "show": "会社は、走行距離が最大70キロ、最高時速12キロだと発表しています。"
+    },
+    {
+     "say": "エーアイで目標を自動で見つけ、追跡する機能もあるとしています。",
+     "show": "AIで目標を自動で見つけ、追跡する機能もあるとしています。"
+    },
+    {
+     "say": "危険な場所に兵士が入らずに、歩兵を支援するねらいです。",
+     "show": "危険な場所に兵士が入らずに、歩兵を支援するねらいです。"
+    },
+    {
+     "say": "まだ試作の段階で、国防省への登録の手続きを進めています。",
+     "show": "まだ試作の段階で、国防省への登録の手続きを進めています。"
+    },
+    {
+     "say": "注文は、来年二月から受け付ける予定だということです。",
+     "show": "注文は、来年2月から受け付ける予定だということです。"
+    },
+    {
+     "say": "性能は開発企業の発表によるもので、独立した確認はとれていません。",
+     "show": "性能は開発企業の発表によるもので、独立した確認はとれていません。"
+    }
+   ],
+   "url": "https://militarnyi.com/en/news/simba-droid-127-simba-droid-40-ukraine-develops-strike-ugvs-equipped-with-machine-guns-automatic-grenade-launchers/",
+   "link": {
+    "url": "https://militarnyi.com/en/news/simba-droid-127-simba-droid-40-ukraine-develops-strike-ugvs-equipped-with-machine-guns-automatic-grenade-launchers/",
+    "title": "SIMBA Droid 12.7 & SIMBA Droid 40: Ukraine Develops Strike UGVs Equipped with Machine Guns & Automatic Grenade Launchers",
+    "site": "Militarnyi",
+    "image": "https://s.militarnyi.com/iqiCW-EUpr5ebCf0/i/0.00x0.07:1.00x1.00/1200x630/p/0/1d/6bed08cb1e90ba50cc9c7951838e31d0.png"
+   }
+  }
+ ],
+ "highlight": 0,
+ "closing": [
+  {
+   "say": "以上、おたラジオでした。今日も一日、お気をつけて。",
+   "show": "以上、おたラジオでした。今日も一日、お気をつけて。"
+  }
+ ]
+}
