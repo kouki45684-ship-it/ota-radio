@@ -1,0 +1,390 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-28",
+ "lang": "ja",
+ "title": "スモレンスクの航空機工場で火災か、カラチェフ攻撃を大統領が認めるほか",
+ "opening": [
+  {
+   "say": "おたラジオです。十二月二十八日月曜日、おはようございます。",
+   "show": "おたラジオです。12月28日月曜日、おはようございます。"
+  },
+  {
+   "say": "今日は軍事のニュースを五本、お届けします。",
+   "show": "今日は軍事のニュースを5本、お届けします。"
+  },
+  {
+   "say": "当事者の発表や報道によるもので、今後、変わる可能性があります。",
+   "show": "当事者の発表や報道によるもので、今後、変わる可能性があります。"
+  }
+ ],
+ "news": [
+  {
+   "label": "スモレンスクの航空機工場で火災か",
+   "points": [
+    "産業施設に被害と知事",
+    "けが人はないと発表",
+    "使われた兵器は情報が分かれる"
+   ],
+   "lines": [
+    {
+     "say": "まず、ロシア西部のスモレンスクです。",
+     "show": "まず、ロシア西部のスモレンスクです。"
+    },
+    {
+     "say": "二十七日の夜遅く、攻撃がありました。",
+     "show": "27日の夜遅く、攻撃がありました。"
+    },
+    {
+     "say": "国境からは、およそ二百八十五キロ離れています。",
+     "show": "国境からは約285キロ離れています。"
+    },
+    {
+     "say": "アノヒン知事は、産業施設に被害が出たと発表しました。",
+     "show": "アノヒン知事は、産業施設に被害が出たと発表しました。"
+    },
+    {
+     "say": "死者やけが人はいないとしています。",
+     "show": "死者やけが人はいないとしています。"
+    },
+    {
+     "say": "知事は、施設の名前を挙げていません。",
+     "show": "知事は、施設の名前を挙げていません。"
+    },
+    {
+     "say": "独立系メディアのアストラは、映像を分析しました。",
+     "show": "独立系メディアのアストラは、映像を分析しました。"
+    },
+    {
+     "say": "燃えているのは、スモレンスク航空機工場だと伝えています。",
+     "show": "燃えているのは、スモレンスク航空機工場だと伝えています。"
+    },
+    {
+     "say": "ウクライナ国防省の情報総局によると、この工場では、",
+     "show": "ウクライナ国防省の情報総局によると、この工場では、"
+    },
+    {
+     "say": "巡航ミサイル、カーエイチ五十九を作っているとされます。",
+     "show": "巡航ミサイルKh-59を作っているとされます。"
+    },
+    {
+     "say": "カーエイチ百一の翼も手がけているということです。",
+     "show": "Kh-101の翼も手がけているということです。"
+    },
+    {
+     "say": "使われた兵器については、報道によって情報が分かれています。",
+     "show": "使われた兵器については、報道によって情報が分かれています。"
+    },
+    {
+     "say": "弾道ミサイル、巡航ミサイル、無人機と、伝え方が異なります。",
+     "show": "弾道ミサイル、巡航ミサイル、無人機と、伝え方が異なります。"
+    },
+    {
+     "say": "ウクライナ軍の参謀本部の発表は、確認できていません。",
+     "show": "ウクライナ軍の参謀本部の発表は、確認できていません。"
+    },
+    {
+     "say": "工場の被害の程度も、まだ分かっていません。",
+     "show": "工場の被害の程度も、まだ分かっていません。"
+    }
+   ],
+   "url": "https://euromaidanpress.com/2026/12/28/reported-missile-strike-on-smolensk-adds-a-maker-of-finished-weapons-to-the-list-of-russian-missile-suppliers-hit-this-month/",
+   "link": {
+    "url": "https://euromaidanpress.com/2026/12/28/reported-missile-strike-on-smolensk-adds-a-maker-of-finished-weapons-to-the-list-of-russian-missile-suppliers-hit-this-month/",
+    "title": "Reported missile strike on Smolensk adds a maker of finished weapons to the list of Russian missile suppliers hit this month",
+    "site": "Euromaidan Press",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Kh-59MK2_maks2009.jpg"
+   }
+  },
+  {
+   "label": "カラチェフ攻撃、大統領が認める",
+   "points": [
+    "国産ミサイルだけと発表",
+    "サプサンなどを使用と発表",
+    "工場の被害は未確認"
+   ],
+   "lines": [
+    {
+     "say": "二つ目は、ロシア西部カラチェフの工場への攻撃です。",
+     "show": "二つ目は、ロシア西部カラチェフの工場への攻撃です。"
+    },
+    {
+     "say": "きのうお伝えした攻撃の、続報です。",
+     "show": "きのうお伝えした攻撃の、続報です。"
+    },
+    {
+     "say": "ゼレンスキー大統領は二十七日、攻撃を認めました。",
+     "show": "ゼレンスキー大統領は27日、攻撃を認めました。"
+    },
+    {
+     "say": "標的は、部品工場エレクトロデターリだと発表しました。",
+     "show": "標的は、部品工場エレクトロデターリだと発表しました。"
+    },
+    {
+     "say": "国産の弾道ミサイル、サプサンとエフピーセブン、",
+     "show": "国産の弾道ミサイル「サプサン」とFP-7、"
+    },
+    {
+     "say": "巡航ミサイルのフラミンゴとネプチューンを使ったとしています。",
+     "show": "巡航ミサイルのフラミンゴとネプチューンを使ったとしています。"
+    },
+    {
+     "say": "ロシア国内の目標を、国産のミサイルだけで攻撃したのは、",
+     "show": "ロシア国内の目標を、国産のミサイルだけで攻撃したのは、"
+    },
+    {
+     "say": "初めてだと、大統領は発表しています。",
+     "show": "初めてだと、大統領は発表しています。"
+    },
+    {
+     "say": "発射した数や、工場の被害は明らかにしていません。",
+     "show": "発射した数や、工場の被害は明らかにしていません。"
+    },
+    {
+     "say": "ロシア国防省は、弾道ミサイル二発と、",
+     "show": "ロシア国防省は、弾道ミサイル2発と、"
+    },
+    {
+     "say": "フラミンゴ四発を迎撃したと主張したと伝えられています。",
+     "show": "フラミンゴ4発を迎撃したと主張したと伝えられています。"
+    },
+    {
+     "say": "地元の知事は、壊れた住宅を百六十棟以上に改めました。",
+     "show": "地元の知事は、壊れた住宅を160棟以上に改めました。"
+    },
+    {
+     "say": "けが人は三人で、工場には触れていません。",
+     "show": "けが人は3人で、工場には触れていません。"
+    },
+    {
+     "say": "工場への命中と被害は、独立して確認されていません。",
+     "show": "工場への命中と被害は、独立して確認されていません。"
+    }
+   ],
+   "url": "https://euromaidanpress.com/2026/12/27/kyiv-names-a-russian-target-for-its-sapsan-ballistic-missile-a-plant-that-feeds-iskanders-and-kinzhals/",
+   "link": {
+    "url": "https://euromaidanpress.com/2026/12/27/kyiv-names-a-russian-target-for-its-sapsan-ballistic-missile-a-plant-that-feeds-iskanders-and-kinzhals/",
+    "title": "Kyiv names a Russian target for its Sapsan ballistic missile—a plant that feeds Iskanders and Kinzhals",
+    "site": "Euromaidan Press",
+    "image": "https://euromaidanpress.com/wp-content/uploads/2025/12/ukraine-sapsan-ballistic-missile-launcher-kyiv-2018.jpg"
+   }
+  },
+  {
+   "label": "無人機197機、うち155機がジェット型と発表",
+   "points": [
+    "165機を撃墜・無力化と発表",
+    "ザポリッジャで3人死亡",
+    "ロシアは198機撃墜と主張"
+   ],
+   "lines": [
+    {
+     "say": "三つ目は、二十八日にかけての夜の無人機攻撃です。",
+     "show": "三つ目は、28日にかけての夜の無人機攻撃です。"
+    },
+    {
+     "say": "ウクライナ空軍は、ロシアが無人機百九十七機を、",
+     "show": "ウクライナ空軍は、ロシアが無人機197機を、"
+    },
+    {
+     "say": "発射したと発表しました。",
+     "show": "発射したと発表しました。"
+    },
+    {
+     "say": "うち百五十五機が、速度の速いジェット型だったとしています。",
+     "show": "うち155機が、速度の速いジェット型だったとしています。"
+    },
+    {
+     "say": "現地の朝八時の時点で、百六十五機を、",
+     "show": "現地の朝8時の時点で、165機を、"
+    },
+    {
+     "say": "撃墜または無力化したと発表しています。",
+     "show": "撃墜または無力化したと発表しています。"
+    },
+    {
+     "say": "十五か所で着弾があり、十四か所に破片が落ちました。",
+     "show": "15か所で着弾があり、14か所に破片が落ちました。"
+    },
+    {
+     "say": "最大十機がまだ飛んでいる段階の、速報値です。",
+     "show": "最大10機がまだ飛んでいる段階の、速報値です。"
+    },
+    {
+     "say": "南部のザポリッジャでは、同じ夜の攻撃で、",
+     "show": "南部のザポリッジャでは、同じ夜の攻撃で、"
+    },
+    {
+     "say": "三人が亡くなったと伝えられています。",
+     "show": "3人が亡くなったと伝えられています。"
+    },
+    {
+     "say": "ロシア国防省は、同じ夜にウクライナの無人機、",
+     "show": "ロシア国防省は、同じ夜にウクライナの無人機、"
+    },
+    {
+     "say": "百九十八機を撃墜したと主張しています。",
+     "show": "198機を撃墜したと主張しています。"
+    },
+    {
+     "say": "発射数と撃墜数は、それぞれの軍の発表のみです。",
+     "show": "発射数と撃墜数は、それぞれの軍の発表のみです。"
+    },
+    {
+     "say": "独立した確認はありません。",
+     "show": "独立した確認はありません。"
+    }
+   ],
+   "url": "https://www.ukrinform.net/rubric-ato/4199465-ukraine-shoots-down-165-russian-drones-in-overnight-attack.html",
+   "link": {
+    "url": "https://www.ukrinform.net/rubric-ato/4199465-ukraine-shoots-down-165-russian-drones-in-overnight-attack.html",
+    "title": "Ukraine shoots down 165 Russian drones in overnight attack",
+    "site": "Ukrinform",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_%2833%29.jpg"
+   }
+  },
+  {
+   "label": "ポーランドにロシアの無人機が墜落",
+   "points": [
+    "けが人はいない",
+    "ジェット型ゲラン5の可能性",
+    "電子戦でそれた可能性"
+   ],
+   "lines": [
+    {
+     "say": "四つ目は、ポーランド東部です。",
+     "show": "四つ目は、ポーランド東部です。"
+    },
+    {
+     "say": "二十六日の夜、ロシアのものとみられる無人機が入りました。",
+     "show": "26日の夜、ロシアのものとみられる無人機が入りました。"
+    },
+    {
+     "say": "およそ二十キロ飛んで、国境に近い村の近くに落ちました。",
+     "show": "約20キロ飛んで、国境に近い村の近くに落ちました。"
+    },
+    {
+     "say": "けが人はいませんでした。",
+     "show": "けが人はいませんでした。"
+    },
+    {
+     "say": "ポーランド軍は、ジェット型のゲラン五の可能性が、",
+     "show": "ポーランド軍は、ジェット型の「ゲラン5」の可能性が、"
+    },
+    {
+     "say": "最も高いと説明しています。",
+     "show": "最も高いと説明しています。"
+    },
+    {
+     "say": "検察は、巡航ミサイル、カーエイチ百一ではないと発表しました。",
+     "show": "検察は、巡航ミサイルKh-101ではないと発表しました。"
+    },
+    {
+     "say": "爆発物が爆発した可能性を示す跡も、見つかったとしています。",
+     "show": "爆発物が爆発した可能性を示す跡も、見つかったとしています。"
+    },
+    {
+     "say": "軍の作戦司令部は、ウクライナの電子戦の影響で、",
+     "show": "軍の作戦司令部は、ウクライナの電子戦の影響で、"
+    },
+    {
+     "say": "コースをそれたおそれがあるとみています。",
+     "show": "コースをそれたおそれがあるとみています。"
+    },
+    {
+     "say": "機種も原因も、暫定的な見方で、捜査が続いています。",
+     "show": "機種も原因も、暫定的な見方で、捜査が続いています。"
+    },
+    {
+     "say": "防空部隊は、最初から追跡していたということです。",
+     "show": "防空部隊は、最初から追跡していたということです。"
+    }
+   ],
+   "url": "https://www.aa.com.tr/en/world/russian-combat-drone-carrying-warhead-crashes-in-southeastern-poland-military-police/4172492",
+   "link": {
+    "url": "https://www.aa.com.tr/en/world/russian-combat-drone-carrying-warhead-crashes-in-southeastern-poland-military-police/4172492",
+    "title": "Russian combat drone carrying warhead crashes in southeastern Poland: Military police",
+    "site": "Anadolu Agency",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Geran-5_launch_-_9_May_2026.png"
+   }
+  },
+  {
+   "label": "前線のスターリンクに不具合の訴え",
+   "points": [
+    "傾くと止まると訴え",
+    "部隊では問題なしとも",
+    "新たな妨害装置を指摘"
+   ],
+   "lines": [
+    {
+     "say": "最後は、ウクライナの前線の衛星通信です。",
+     "show": "最後は、ウクライナの前線の衛星通信です。"
+    },
+    {
+     "say": "スターリンクの軍用版、スターシールドについてです。",
+     "show": "スターリンクの軍用版、スターシールドについてです。"
+    },
+    {
+     "say": "無人機の支援者は二十六日、不具合を訴えました。",
+     "show": "無人機の支援者は26日、不具合を訴えました。"
+    },
+    {
+     "say": "移動中に端末が傾くと、止まるようになったとしています。",
+     "show": "移動中に端末が傾くと、止まるようになったとしています。"
+    },
+    {
+     "say": "一方、国防省系の通信社は同じ日、",
+     "show": "一方、国防省系の通信社は同じ日、"
+    },
+    {
+     "say": "部隊で問題は記録されていないと伝えました。",
+     "show": "部隊で問題は記録されていないと伝えました。"
+    },
+    {
+     "say": "傾きの問題には、触れていません。",
+     "show": "傾きの問題には、触れていません。"
+    },
+    {
+     "say": "大統領顧問のベスクレストノフ氏は二十七日、",
+     "show": "大統領顧問のベスクレストノフ氏は27日、"
+    },
+    {
+     "say": "アメリカ側の新たな制限は、確認されなかったと説明しました。",
+     "show": "アメリカ側の新たな制限は、確認されなかったと説明しました。"
+    },
+    {
+     "say": "ロシアの電子戦装置が、新たに見つかっていると述べています。",
+     "show": "ロシアの電子戦装置が、新たに見つかっていると述べています。"
+    },
+    {
+     "say": "通信の端末に影響する装置だということです。",
+     "show": "通信の端末に影響する装置だということです。"
+    },
+    {
+     "say": "ただし、不具合がこの装置のせいだと、",
+     "show": "ただし、不具合がこの装置のせいだと、"
+    },
+    {
+     "say": "証明されたわけではありません。",
+     "show": "証明されたわけではありません。"
+    },
+    {
+     "say": "原因は、まだはっきりしていません。",
+     "show": "原因は、まだはっきりしていません。"
+    }
+   ],
+   "url": "https://euromaidanpress.com/2026/12/27/ukraines-starlink-faces-new-russian-jammers-while-reported-us-limits-remain-unconfirmed-presidential-adviser/",
+   "link": {
+    "url": "https://euromaidanpress.com/2026/12/27/ukraines-starlink-faces-new-russian-jammers-while-reported-us-limits-remain-unconfirmed-presidential-adviser/",
+    "title": "Ukraine's Starlink faces new Russian jammers, while reported US limits remain unconfirmed — presidential adviser",
+    "site": "Euromaidan Press",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "以上、おたラジオでした。今日も一日、お気をつけて。",
+   "show": "以上、おたラジオでした。今日も一日、お気をつけて。"
+  }
+ ],
+ "highlight": 0
+}
